@@ -19,17 +19,17 @@
   
   <!-- LEFT (ATA) -->
   <div align="center"><a href="https://ch3shyre.atabook.org">
-    <img src="https://github.com/user-attachments/assets/699ba724-0b7c-4d58-92e2-3d4d9a4fdf72"width="170">ata
+    <img src="https://github.com/user-attachments/assets/32ce0045-8d7f-4464-8b17-81d54dbaf502"width="300">ata
   </a>
 
   <!-- CENTER (CARRD) -->
   <a href="https://mikesz.carrd.co">
-    <img src="https://github.com/user-attachments/assets/dd8b27fd-dbce-4337-a120-21d27f54b6b0"width="170">carrd
+    <img src="https://github.com/user-attachments/assets/893e3d13-a012-49a5-8877-c4a064fd0c58"width="300">carrd
   </a>
 
   <!-- RIGHT (STRAW) -->
   <a href="https://spokeidk.straw.page">
-    <img src="https://github.com/user-attachments/assets/68320811-147a-4d36-85f0-6c0eed4d5334"width="170">straw
+    <img src="https://github.com/user-attachments/assets/77accbe0-c0b8-4ca6-9187-cfb150e00849"width="300">straw
   </a>
 
 </div>
