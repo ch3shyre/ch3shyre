@@ -23,7 +23,7 @@
   </a>
 
   <!-- CENTER (CARRD) -->
-  <a href="https://mikesz.carrd.co">
+  <a href="https://rexsuperintendent.carrd.co">
     <img src="https://github.com/user-attachments/assets/1bff8de3-77aa-43ee-ad30-fe69bf655607"width="150">carrd
   </a>
 
