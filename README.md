@@ -29,7 +29,7 @@
 
   <!-- RIGHT (STRAW) -->
   <a href="https://superintendent.straw.page">
-    <img src="https://github.com/user-attachments/assets/d0c27f75-7069-455d-83ed-cc5485bcfaf6"width="150"> . 
+    <img src="https://github.com/user-attachments/assets/7291f0fe-1171-4464-9052-8b2ca9c8316d"width="150"> . 
   </a>
 
 </div>
