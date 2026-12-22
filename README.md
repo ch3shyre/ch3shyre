@@ -19,17 +19,17 @@
   
   <!-- LEFT (ATA) -->
   <div align="center"><a href="https://ch3shyre.atabook.org">
-    <img src="https://github.com/user-attachments/assets/11594074-362f-4a75-beef-f271490667df"width="150"> . 
+    <img src="https://github.com/user-attachments/assets/11594074-362f-4a75-beef-f271490667df"width="200"> . 
   </a>
 
   <!-- CENTER (CARRD) -->
   <a href="https://rexsuperintendent.carrd.co">
-    <img src="https://github.com/user-attachments/assets/1bff8de3-77aa-43ee-ad30-fe69bf655607"width="150"> . 
+    <img src="https://github.com/user-attachments/assets/1bff8de3-77aa-43ee-ad30-fe69bf655607"width="200"> . 
   </a>
 
   <!-- RIGHT (STRAW) -->
   <a href="https://superintendent.straw.page">
-    <img src="https://github.com/user-attachments/assets/7291f0fe-1171-4464-9052-8b2ca9c8316d"width="150"> . 
+    <img src="https://github.com/user-attachments/assets/7291f0fe-1171-4464-9052-8b2ca9c8316d"width="200"> . 
   </a>
 
 </div>
